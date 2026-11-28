@@ -152,6 +152,22 @@ The objective of DineMind AI is to modernize traditional restaurant management b
 - Real-time order notifications.
 - Cloud deployment.
 - Enhanced restaurant performance analytics.
+## 📸 Application Screenshots
+
+### 1. Login & Registration
+![Login](screenshots/login.png)
+
+### 2. Customer Dashboard
+![Customer Dashboard](screenshots/customer-dashboard.png)
+
+### 3. Food Menu & Cart
+![Food Menu](screenshots/food-menu.png)
+
+### 4. Staff Dashboard
+![Staff Dashboard](screenshots/staff-dashboard.png)
+
+### 5. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ## 👩‍💻 Developer
 
