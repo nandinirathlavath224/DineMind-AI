@@ -1,0 +1,511 @@
+/* =========================================
+   DineMind AI - Food Menu
+   Premium Dark Restaurant Theme
+   ========================================= */
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: #120d09 !important;
+}
+
+/* =========================================
+   MAIN PAGE BACKGROUND
+   ========================================= */
+
+.food-menu-page {
+  min-height: 100vh !important;
+
+  background:
+    radial-gradient(
+      circle at 12% 8%,
+      rgba(255, 120, 55, 0.14),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 88% 35%,
+      rgba(255, 190, 80, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #120d09,
+      #21140d,
+      #0d0d0d
+    ) !important;
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.food-menu-page header {
+  background:
+    linear-gradient(
+      135deg,
+      #111111,
+      #24150e,
+      #111111
+    ) !important;
+
+  border-bottom: 1px solid
+    rgba(255, 180, 70, 0.25) !important;
+
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* DineMind AI title */
+
+.food-menu-page header h1 {
+  color: #ffffff !important;
+}
+
+/* Discover • Choose • Enjoy */
+
+.food-menu-page header p {
+  color: #ffd166 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+
+.food-menu-page main {
+  background: transparent !important;
+}
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+
+.food-menu-page main h1 {
+  color: #ffffff !important;
+}
+
+/* 50+ delicious choices... */
+
+.food-menu-page .hero-subtitle {
+  color: #ffd166 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.4px !important;
+}
+
+/*
+   If your 50+ text does not have
+   className="hero-subtitle", this selector
+   still targets the paragraph near the hero.
+*/
+
+.food-menu-page main > div p {
+  color: #ffd166 !important;
+}
+
+/* =========================================
+   FOOD ITEM NAMES
+   ========================================= */
+
+.food-menu-page h3,
+.food-menu-page h4,
+.food-menu-page h5 {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  color: #17110d !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: 21px !important;
+  font-weight: 700 !important;
+
+  line-height: 1.3 !important;
+  letter-spacing: 0.2px !important;
+
+  text-shadow: none !important;
+
+  margin-top: 12px !important;
+  margin-bottom: 8px !important;
+}
+
+/* =========================================
+   FOOD DESCRIPTIONS
+   ========================================= */
+
+/*
+   IMPORTANT:
+   Food descriptions remain DARK/BLACK.
+   Example:
+   "Chilled carbonated soft drink"
+*/
+
+.food-menu-page p {
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif !important;
+
+  color: #514841 !important;
+
+  font-size: 15px !important;
+  font-weight: 500 !important;
+
+  line-height: 1.6 !important;
+  letter-spacing: 0.15px !important;
+
+  opacity: 1 !important;
+}
+
+/* =========================================
+   HERO SUBTITLE OVERRIDE
+   ========================================= */
+
+/*
+   Only the special hero subtitle is yellow.
+   Normal food descriptions remain dark.
+*/
+
+.food-menu-page .hero-subtitle {
+  color: #ffd166 !important;
+}
+
+/* =========================================
+   50+ TEXT
+   ========================================= */
+
+/*
+   If the 50+ text does not have a class,
+   this targets the paragraph in the hero area.
+*/
+
+.food-menu-page .hero-section p {
+  color: #ffd166 !important;
+}
+
+/* =========================================
+   FOOD CARDS
+   ========================================= */
+
+.food-menu-page div[style*="background-color"] {
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.30);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* =========================================
+   FOOD IMAGES
+   ========================================= */
+
+.food-menu-page img {
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.food-menu-page img:hover {
+  transform: scale(1.03);
+
+  filter:
+    brightness(1.04)
+    saturate(1.08);
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.food-menu-page button {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.food-menu-page button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 7px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================
+   SEARCH INPUT
+   ========================================= */
+
+.food-menu-page input {
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif !important;
+}
+
+.food-menu-page input:focus {
+  outline: none !important;
+
+  box-shadow:
+    0 0 0 4px rgba(255, 105, 50, 0.18),
+    0 8px 25px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* =========================================
+   BROWSE CATEGORIES
+   ========================================= */
+
+.food-menu-page .category-section-title {
+  color: #ffffff !important;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif !important;
+
+  font-size: 28px !important;
+  font-weight: 700 !important;
+
+  text-align: center;
+
+  margin-bottom: 18px !important;
+
+  position: relative;
+}
+
+/* Gold line below Browse Categories */
+
+.food-menu-page .category-section-title::after {
+  content: "";
+
+  display: block;
+
+  width: 90px;
+  height: 3px;
+
+  margin: 10px auto 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffd166,
+      #ffb703,
+      #ffd166
+    );
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 0 10px rgba(255, 209, 102, 0.35);
+}
+
+/* =========================================
+   CATEGORY BUTTON CONTAINER
+   ========================================= */
+
+.food-menu-page .category-filters {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 30px;
+}
+
+/* =========================================
+   CATEGORY BUTTONS
+   ========================================= */
+
+.food-menu-page .category-filters button {
+  border: none !important;
+
+  border-radius: 25px !important;
+
+  padding:
+    11px 18px !important;
+
+  cursor: pointer;
+
+  font-weight: 700 !important;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+/* Category hover */
+
+.food-menu-page .category-filters button:hover {
+  transform: translateY(-3px);
+
+  filter: brightness(1.08);
+
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* =========================================
+   COLORFUL CATEGORY BUTTONS
+   ========================================= */
+
+/* All */
+
+.food-menu-page .category-filters button:nth-child(1) {
+  background: #7b2cbf !important;
+  color: #ffffff !important;
+}
+
+/* Beverages */
+
+.food-menu-page .category-filters button:nth-child(2) {
+  background: #008c95 !important;
+  color: #ffffff !important;
+}
+
+/* Biryani */
+
+.food-menu-page .category-filters button:nth-child(3) {
+  background: #e67e22 !important;
+  color: #ffffff !important;
+}
+
+/* Desserts */
+
+.food-menu-page .category-filters button:nth-child(4) {
+  background: #d63384 !important;
+  color: #ffffff !important;
+}
+
+/* Main Course */
+
+.food-menu-page .category-filters button:nth-child(5) {
+  background: #c0392b !important;
+  color: #ffffff !important;
+}
+
+/* Milkshakes */
+
+.food-menu-page .category-filters button:nth-child(6) {
+  background: #8e44ad !important;
+  color: #ffffff !important;
+}
+
+/* Rice & Noodles */
+
+.food-menu-page .category-filters button:nth-child(7) {
+  background: #2874a6 !important;
+  color: #ffffff !important;
+}
+
+/* Snacks */
+
+.food-menu-page .category-filters button:nth-child(8) {
+  background: #d35400 !important;
+  color: #ffffff !important;
+}
+
+/* Starters */
+
+.food-menu-page .category-filters button:nth-child(9) {
+  background: #e74c3c !important;
+  color: #ffffff !important;
+}
+
+/* Tiffins */
+
+.food-menu-page .category-filters button:nth-child(10) {
+  background: #27ae60 !important;
+  color: #ffffff !important;
+}
+
+/* =========================================
+   PRICE
+   ========================================= */
+
+.food-menu-page strong {
+  display: inline-block !important;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  color: #b84416 !important;
+
+  font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif !important;
+
+  font-size: 21px !important;
+  font-weight: 800 !important;
+
+  line-height: 1.3 !important;
+}
+
+/* =========================================
+   AVAILABILITY
+   ========================================= */
+
+.food-menu-page span[style*="16803c"] {
+  color: #08752f !important;
+
+  font-weight: 700 !important;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 700px) {
+
+  .food-menu-page h3,
+  .food-menu-page h4,
+  .food-menu-page h5 {
+    font-size: 19px !important;
+
+    color: #17110d !important;
+  }
+
+  .food-menu-page p {
+    font-size: 14px !important;
+
+    color: #514841 !important;
+  }
+
+  .food-menu-page strong {
+    font-size: 19px !important;
+  }
+
+  .food-menu-page .category-section-title {
+    font-size: 24px !important;
+  }
+
+  .food-menu-page .category-filters {
+    gap: 8px;
+  }
+
+  .food-menu-page .category-filters button {
+    padding:
+      9px 14px !important;
+
+    font-size: 13px !important;
+  }
+}
+/* ONLY the 50+ choices line */
+.food-menu-page .menu-subtitle {
+  color: #ffd166 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+}

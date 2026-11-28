@@ -1,0 +1,2033 @@
+/* =====================================================
+   DINEMIND AI - CUSTOMER DASHBOARD
+   PREMIUM DARK RESTAURANT UI
+===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.customer-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(255, 93, 45, 0.10),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(255, 166, 77, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #080808 0%,
+      #101010 45%,
+      #17100c 100%
+    );
+
+  color: #ffffff;
+  font-family:
+    "DM Sans",
+    Arial,
+    sans-serif;
+
+  min-height: 100vh;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.customer-header {
+  min-height: 82px;
+
+  padding:
+    14px
+    42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background:
+    linear-gradient(
+      135deg,
+      #111111,
+      #18120f
+    );
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.07);
+
+  box-shadow:
+    0 10px 40px
+    rgba(0, 0, 0, 0.35);
+
+  position: relative;
+  z-index: 20;
+}
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.customer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.customer-brand-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.customer-logo {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff5a36,
+      #ff9b45
+    );
+
+  box-shadow:
+    0 8px 25px
+    rgba(255, 90, 54, 0.25);
+
+  font-size: 21px;
+}
+
+.customer-brand-main h1 {
+  margin: 0;
+
+  font-size: 27px;
+  font-weight: 800;
+
+  letter-spacing: -0.8px;
+}
+
+.customer-brand-main h1 span {
+  background:
+    linear-gradient(
+      135deg,
+      #ff673d,
+      #ffb347
+    );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =====================================================
+   OWNER SIGNATURE
+===================================================== */
+
+.customer-owner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-top: 3px;
+  margin-left: 50px;
+
+  color:
+    rgba(255, 255, 255, 0.52);
+
+  font-size: 8px;
+  font-weight: 600;
+
+  letter-spacing: 1.25px;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.owner-line {
+  width: 14px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #ff8748
+    );
+}
+
+.owner-line:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      #ff8748,
+      transparent
+    );
+}
+
+/* =====================================================
+   HEADER RIGHT
+===================================================== */
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header-welcome {
+  color:
+    rgba(255, 255, 255, 0.65);
+
+  font-size: 14px;
+}
+
+.header-welcome strong {
+  color: #ffffff;
+}
+
+.customer-logout {
+  border: 1px solid
+    rgba(255, 255, 255, 0.12);
+
+  background:
+    rgba(255, 255, 255, 0.05);
+
+  color: #ffffff;
+
+  padding:
+    10px
+    17px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  transition:
+    0.25s ease;
+}
+
+.customer-logout:hover {
+  background:
+    rgba(255, 90, 54, 0.15);
+
+  border-color:
+    rgba(255, 90, 54, 0.4);
+
+  transform:
+    translateY(-2px);
+}
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.customer-main {
+  width: 100%;
+  max-width: 1450px;
+
+  margin: auto;
+
+  padding:
+    32px 42px 60px;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.customer-hero {
+  position: relative;
+
+  min-height: 405px;
+
+  overflow: hidden;
+
+  border-radius: 28px;
+
+  padding:
+    60px 55px;
+
+  background:
+    radial-gradient(
+      circle at 85% 50%,
+      rgba(255, 102, 45, 0.20),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #181818,
+      #21140e
+    );
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 25px 80px
+    rgba(0, 0, 0, 0.45);
+}
+
+.customer-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 400px;
+  height: 400px;
+
+  right: -120px;
+  top: -160px;
+
+  border-radius: 50%;
+
+  border:
+    1px solid
+    rgba(255, 126, 65, 0.15);
+
+  box-shadow:
+    0 0 100px
+    rgba(255, 102, 45, 0.12);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+
+  width: 52%;
+}
+
+.hero-label {
+  display: inline-flex;
+
+  padding:
+    8px 14px;
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 105, 55, 0.10);
+
+  border:
+    1px solid
+    rgba(255, 105, 55, 0.22);
+
+  color:
+    #ff9a64;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+.hero-slogan {
+  margin:
+    24px 0 14px;
+
+  font-size:
+    clamp(42px, 5vw, 70px);
+
+  line-height: 0.98;
+
+  letter-spacing: -3px;
+
+  font-weight: 900;
+}
+
+.hero-slogan span {
+  background:
+    linear-gradient(
+      135deg,
+      #ff673d,
+      #ffb347
+    );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+  max-width: 540px;
+
+  color:
+    rgba(255, 255, 255, 0.60);
+
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  margin-bottom: 20px;
+}
+
+.hero-tagline {
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  font-size: 12px;
+
+  letter-spacing: 3px;
+
+  font-weight: 600;
+}
+
+/* =====================================================
+   HERO IMAGE
+===================================================== */
+
+.hero-food-image {
+  position: absolute;
+
+  right: 0;
+  top: 0;
+
+  width: 50%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 3;
+
+  pointer-events: none;
+}
+
+.hero-food-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  object-position: center;
+
+  filter:
+    drop-shadow(
+      0 0 28px
+      rgba(255, 90, 54, 0.28)
+    )
+    drop-shadow(
+      0 0 70px
+      rgba(255, 170, 60, 0.14)
+    );
+
+  animation:
+    heroFoodFloat
+    5s
+    ease-in-out
+    infinite;
+}
+
+@keyframes heroFoodFloat {
+
+  0%,
+  100% {
+    transform:
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      translateY(-8px);
+  }
+}
+
+/* =====================================================
+   SECTION
+===================================================== */
+
+.dashboard-section {
+  margin-top: 55px;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-label {
+  color:
+    #ff8755;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  margin:
+    8px 0 0;
+
+  font-size: 30px;
+
+  letter-spacing: -1px;
+}
+
+.section-heading h2 span {
+  color:
+    #ff7848;
+}
+
+/* =====================================================
+   FEATURE GRID
+===================================================== */
+
+.customer-feature-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 18px;
+}
+
+.customer-feature-card {
+  position: relative;
+
+  padding: 25px;
+
+  min-height: 220px;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.065),
+      rgba(255, 255, 255, 0.025)
+    );
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.customer-feature-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  right: -50px;
+  bottom: -60px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255, 90, 54, 0.15);
+
+  filter:
+    blur(25px);
+}
+
+.customer-feature-card:hover {
+  transform:
+    translateY(-7px);
+
+  border-color:
+    rgba(255, 103, 61, 0.35);
+
+  box-shadow:
+    0 20px 50px
+    rgba(0, 0, 0, 0.35);
+}
+
+.feature-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 90, 54, 0.12);
+
+  border:
+    1px solid
+    rgba(255, 90, 54, 0.18);
+
+  font-size: 22px;
+}
+
+.feature-arrow {
+  font-size: 20px;
+
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  transition:
+    0.25s ease;
+}
+
+.customer-feature-card:hover
+.feature-arrow {
+  color: #ff7950;
+
+  transform:
+    translateX(4px);
+}
+
+.customer-feature-card h3 {
+  margin:
+    25px 0 8px;
+
+  font-size: 19px;
+}
+
+.customer-feature-card p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.48);
+
+  font-size: 13px;
+
+  line-height: 1.65;
+}
+
+.feature-link {
+  position: absolute;
+
+  left: 25px;
+  bottom: 22px;
+
+  color:
+    #ff8755;
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+/* =====================================================
+   TASTE INTELLIGENCE
+===================================================== */
+
+.taste-intelligence {
+  position: relative;
+
+  margin-top: 60px;
+
+  padding:
+    60px 55px;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 90, 54, 0.14),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      #15110f,
+      #0b0b0b
+    );
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 30px 100px
+    rgba(0, 0, 0, 0.45);
+}
+
+.taste-glow {
+  position: absolute;
+
+  width: 450px;
+  height: 450px;
+
+  left: 50%;
+  top: -300px;
+
+  transform:
+    translateX(-50%);
+
+  border-radius: 50%;
+
+  background:
+    rgba(255, 92, 45, 0.16);
+
+  filter:
+    blur(90px);
+
+  pointer-events: none;
+}
+
+.taste-content {
+  position: relative;
+  z-index: 2;
+}
+
+.taste-header {
+  text-align: center;
+
+  max-width: 760px;
+
+  margin:
+    0 auto 40px;
+}
+
+.taste-label {
+  color:
+    #ff8c5b;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.brain-badge {
+  width: 64px;
+  height: 64px;
+
+  margin:
+    18px auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 90, 54, 0.20),
+      rgba(255, 176, 70, 0.10)
+    );
+
+  border:
+    1px solid
+    rgba(255, 115, 65, 0.25);
+
+  font-size: 28px;
+
+  box-shadow:
+    0 10px 40px
+    rgba(255, 90, 54, 0.12);
+}
+
+.taste-header h2 {
+  margin:
+    0 0 12px;
+
+  font-size:
+    clamp(30px, 4vw, 48px);
+
+  letter-spacing: -1.5px;
+}
+
+.taste-header h2 span {
+  background:
+    linear-gradient(
+      135deg,
+      #ff653d,
+      #ffb347
+    );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.taste-header p {
+  color:
+    rgba(255, 255, 255, 0.52);
+
+  line-height: 1.8;
+
+  font-size: 14px;
+}
+
+/* =====================================================
+   INTELLIGENCE GRID
+===================================================== */
+
+.intelligence-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.intelligence-card {
+  padding: 25px 22px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.07);
+
+  transition:
+    0.3s ease;
+}
+
+.intelligence-card:hover {
+  background:
+    rgba(255, 255, 255, 0.06);
+
+  border-color:
+    rgba(255, 103, 61, 0.25);
+
+  transform:
+    translateY(-4px);
+}
+
+.intelligence-icon {
+  font-size: 23px;
+
+  margin-bottom: 16px;
+}
+
+.intelligence-card h3 {
+  margin:
+    0 0 8px;
+
+  font-size: 15px;
+}
+
+.intelligence-card p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.43);
+
+  font-size: 12px;
+
+  line-height: 1.65;
+}
+
+/* =====================================================
+   HOW DINEMIND THINKS
+===================================================== */
+
+.how-dinemind {
+  display: flex;
+
+  gap: 18px;
+
+  padding: 24px;
+
+  margin-bottom: 30px;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 90, 54, 0.08),
+      rgba(255, 255, 255, 0.025)
+    );
+
+  border:
+    1px solid
+    rgba(255, 90, 54, 0.14);
+}
+
+.how-icon {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background:
+    rgba(255, 145, 65, 0.10);
+
+  font-size: 20px;
+}
+
+.how-dinemind h3 {
+  margin:
+    0 0 7px;
+
+  font-size: 15px;
+}
+
+.how-dinemind p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.48);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+/* =====================================================
+   ACTION
+===================================================== */
+
+.taste-action {
+  text-align: center;
+
+  padding:
+    10px 0 25px;
+}
+
+.recommend-button {
+  border: none;
+
+  padding:
+    15px 28px;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff5935,
+      #ff9b45
+    );
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 12px 35px
+    rgba(255, 90, 54, 0.22);
+
+  transition:
+    0.25s ease;
+}
+
+.recommend-button:hover {
+  transform:
+    translateY(-3px);
+
+  box-shadow:
+    0 18px 45px
+    rgba(255, 90, 54, 0.32);
+}
+
+.recommend-button:disabled {
+  opacity: 0.65;
+
+  cursor:
+    not-allowed;
+
+  transform:
+    none;
+}
+
+.learning-note {
+  margin-top: 12px;
+
+  color:
+    rgba(255, 255, 255, 0.28);
+
+  font-size: 10px;
+}
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.recommendation-message {
+  margin:
+    10px auto 25px;
+
+  padding:
+    13px 18px;
+
+  max-width: 700px;
+
+  border-radius: 12px;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.07);
+
+  text-align: center;
+
+  color:
+    rgba(255, 255, 255, 0.65);
+
+  font-size: 12px;
+}
+
+.recommendation-message span {
+  color: #ff884f;
+
+  margin-right: 8px;
+}
+
+/* =====================================================
+   TOP RECOMMENDATION
+===================================================== */
+
+.top-recommendation {
+  margin-top: 25px;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 90, 54, 0.10),
+      rgba(255, 255, 255, 0.035)
+    );
+
+  border:
+    1px solid
+    rgba(255, 103, 61, 0.20);
+
+  box-shadow:
+    0 20px 60px
+    rgba(0, 0, 0, 0.22);
+}
+
+.top-pick-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.top-pick-label {
+  color:
+    #ff9b62;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.top-pick-header h3 {
+  margin:
+    8px 0 4px;
+
+  font-size: 28px;
+}
+
+.top-category {
+  color:
+    rgba(255, 255, 255, 0.40);
+
+  font-size: 12px;
+}
+
+.match-score {
+  min-width: 105px;
+
+  text-align: center;
+
+  padding: 15px;
+
+  border-radius: 16px;
+
+  background:
+    rgba(255, 90, 54, 0.10);
+
+  border:
+    1px solid
+    rgba(255, 90, 54, 0.20);
+}
+
+.match-score strong {
+  display: block;
+
+  color:
+    #ff8a52;
+
+  font-size: 28px;
+}
+
+.match-score span {
+  color:
+    rgba(255, 255, 255, 0.42);
+
+  font-size: 8px;
+
+  letter-spacing: 1px;
+}
+
+.match-bar-container {
+  height: 7px;
+
+  margin:
+    22px 0 28px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background:
+    rgba(255, 255, 255, 0.08);
+}
+
+.match-bar {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff5935,
+      #ffb347
+    );
+
+  transition:
+    width 0.8s ease;
+}
+
+/* =====================================================
+   RECOMMENDATION DETAILS
+===================================================== */
+
+.recommendation-details {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 15px;
+}
+
+.detail-box {
+  display: flex;
+
+  gap: 14px;
+
+  padding: 18px;
+
+  border-radius: 15px;
+
+  background:
+    rgba(0, 0, 0, 0.20);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.05);
+}
+
+.detail-icon {
+  font-size: 19px;
+}
+
+.detail-title {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+.detail-box p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.63);
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+/* =====================================================
+   CONFIDENCE
+===================================================== */
+
+.confidence-row {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 20px;
+
+  padding-top: 18px;
+
+  border-top:
+    1px solid
+    rgba(255, 255, 255, 0.06);
+}
+
+.confidence-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color:
+    rgba(255, 255, 255, 0.65);
+
+  font-size: 11px;
+}
+
+.confidence-icon {
+  font-size: 15px;
+}
+
+.confidence-badge {
+  padding:
+    5px 9px;
+
+  border-radius: 7px;
+
+  font-size: 9px;
+
+  font-weight: 800;
+}
+
+.confidence-high {
+  color: #65e6a5;
+
+  background:
+    rgba(65, 230, 150, 0.10);
+}
+
+.confidence-medium {
+  color: #ffd166;
+
+  background:
+    rgba(255, 209, 102, 0.10);
+}
+
+.confidence-good {
+  color: #66b5ff;
+
+  background:
+    rgba(102, 181, 255, 0.10);
+}
+
+.confidence-text {
+  color:
+    rgba(255, 255, 255, 0.28);
+
+  font-size: 10px;
+}
+
+/* =====================================================
+   MORE PICKS
+===================================================== */
+
+.more-picks {
+  margin-top: 35px;
+}
+
+.more-picks-heading {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+}
+
+.more-picks-heading > div > span {
+  color:
+    #ff8755;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.more-picks-heading h3 {
+  margin:
+    6px 0 0;
+
+  font-size: 21px;
+}
+
+.more-picks-count {
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  font-size: 9px;
+
+  letter-spacing: 1px;
+}
+
+.more-picks-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 14px;
+}
+
+.pick-card {
+  padding: 20px;
+
+  border-radius: 16px;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.07);
+
+  transition:
+    0.25s ease;
+}
+
+.pick-card:hover {
+  transform:
+    translateY(-4px);
+
+  border-color:
+    rgba(255, 103, 61, 0.22);
+}
+
+.pick-card-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pick-icon {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background:
+    rgba(255, 90, 54, 0.10);
+}
+
+.pick-score {
+  color:
+    #ff925d;
+
+  font-size: 14px;
+
+  font-weight: 800;
+}
+
+.pick-card h4 {
+  margin:
+    17px 0 4px;
+
+  font-size: 14px;
+}
+
+.pick-category {
+  color:
+    rgba(255, 255, 255, 0.34);
+
+  font-size: 10px;
+}
+
+.pick-progress {
+  height: 4px;
+
+  margin:
+    15px 0;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  background:
+    rgba(255, 255, 255, 0.07);
+}
+
+.pick-progress div {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff5b37,
+      #ffad4f
+    );
+}
+
+.pick-card p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.38);
+
+  font-size: 10px;
+
+  line-height: 1.6;
+}
+
+/* =====================================================
+   FOOTER SLOGAN
+===================================================== */
+
+.customer-footer-slogan {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 12px;
+
+  padding:
+    45px 0 10px;
+
+  color:
+    rgba(255, 255, 255, 0.35);
+
+  font-size: 12px;
+
+  letter-spacing: 1px;
+}
+
+.customer-footer-slogan strong {
+  color:
+    #ff7848;
+}
+
+.customer-footer-slogan span {
+  font-size: 16px;
+}
+
+/* =====================================================
+   RESPONSIVE - 1150px
+===================================================== */
+
+@media (max-width: 1150px) {
+
+  .customer-feature-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .intelligence-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .more-picks-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+/* =====================================================
+   RESPONSIVE - 900px
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .customer-header {
+    padding:
+      14px 22px;
+  }
+
+  .customer-main {
+    padding:
+      25px 22px 50px;
+  }
+
+  .customer-hero {
+    padding:
+      40px 35px;
+
+    min-height: 600px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-food-image {
+    position: absolute;
+
+    width: 100%;
+    height: 270px;
+
+    top: auto;
+    bottom: -20px;
+    right: 0;
+  }
+
+  .hero-food-image img {
+    width: 90%;
+  }
+
+  .taste-intelligence {
+    padding:
+      45px 30px;
+  }
+
+}
+
+/* =====================================================
+   RESPONSIVE - 650px
+===================================================== */
+
+@media (max-width: 650px) {
+
+  .customer-header {
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+  .customer-brand-main h1 {
+    font-size: 21px;
+  }
+
+  .customer-logo {
+    width: 34px;
+    height: 34px;
+
+    font-size: 17px;
+  }
+
+  .customer-owner {
+    margin-left: 43px;
+
+    font-size: 6.5px;
+
+    letter-spacing: 0.8px;
+  }
+
+  .header-right {
+    gap: 8px;
+  }
+
+  .header-welcome {
+    display: none;
+  }
+
+  .customer-logout {
+    padding:
+      8px 11px;
+
+    font-size: 11px;
+  }
+
+  .customer-main {
+    padding:
+      18px 14px 40px;
+  }
+
+  .customer-hero {
+    min-height: 590px;
+
+    padding:
+      35px 25px;
+
+    border-radius: 22px;
+  }
+
+  .hero-slogan {
+    font-size: 48px;
+
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .customer-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .taste-intelligence {
+    padding:
+      40px 20px;
+
+    border-radius: 22px;
+  }
+
+  .intelligence-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-details {
+    grid-template-columns: 1fr;
+  }
+
+  .top-pick-header {
+    align-items: flex-start;
+  }
+
+  .top-pick-header h3 {
+    font-size: 22px;
+  }
+
+  .match-score {
+    min-width: 85px;
+  }
+
+  .confidence-row {
+    flex-wrap: wrap;
+  }
+
+  .more-picks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-footer-slogan {
+    flex-wrap: wrap;
+
+    text-align: center;
+
+    line-height: 1.8;
+  }
+
+}
+
+/* =====================================================
+   RESPONSIVE - 430px
+===================================================== */
+
+@media (max-width: 430px) {
+
+  .customer-header {
+    padding:
+      12px 14px;
+  }
+
+  .customer-owner {
+    display: none;
+  }
+
+  .customer-brand-main h1 {
+    font-size: 19px;
+  }
+
+  .customer-hero {
+    min-height: 560px;
+
+    padding:
+      28px 20px;
+  }
+
+  .hero-label {
+    font-size: 8px;
+
+    letter-spacing: 1px;
+  }
+
+  .hero-slogan {
+    font-size: 40px;
+  }
+
+  .hero-food-image {
+    height: 230px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .top-recommendation {
+    padding: 20px;
+  }
+
+  .top-pick-header {
+    flex-direction: column;
+  }
+
+  .match-score {
+    align-self: flex-start;
+  }
+
+  .taste-header h2 {
+    font-size: 30px;
+  }
+
+}
+/* =====================================================
+   FEATURE CARD VISIBILITY FIX
+   ===================================================== */
+
+/* Make Reservations card match the other cards */
+.customer-feature-grid .customer-feature-card:nth-child(3) {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.065),
+      rgba(255, 255, 255, 0.025)
+    ) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+/* Reservations heading */
+.customer-feature-grid .customer-feature-card:nth-child(3) h3 {
+  color: #ffffff !important;
+}
+
+/* Reservations description */
+.customer-feature-grid .customer-feature-card:nth-child(3) p {
+  color: rgba(255, 255, 255, 0.58) !important;
+}
+
+/* Reservations arrow */
+.customer-feature-grid .customer-feature-card:nth-child(3) .feature-arrow {
+  color: #ff8755 !important;
+}
+
+/* Reservations button/link */
+.customer-feature-grid .customer-feature-card:nth-child(3) .feature-link {
+  color: #ff8755 !important;
+}
+
+/* Make the section title clearly visible */
+.section-heading h2 {
+  color: #ffffff !important;
+}
+
+.section-heading h2 span {
+  color: #ff7848 !important;
+}
+/* =====================================================
+   MY RESERVATIONS - DARK PREMIUM THEME
+   ===================================================== */
+
+/* Main My Reservations container */
+.my-reservations {
+  background:
+    radial-gradient(
+      circle at 90% 0%,
+      rgba(255, 120, 55, 0.10),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #17110e,
+      #0f0d0c
+    ) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35) !important;
+  color: #ffffff !important;
+}
+
+/* My Reservations heading */
+.my-reservations h2,
+.my-reservations h3 {
+  color: #ffffff !important;
+}
+
+/* Individual reservation cards */
+.my-reservation-card {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.065),
+      rgba(255, 255, 255, 0.025)
+    ) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.30) !important;
+
+  color: #ffffff !important;
+}
+
+/* Reservation card hover */
+.my-reservation-card:hover {
+  border-color: rgba(255, 103, 61, 0.35) !important;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.40) !important;
+}
+
+/* Table heading */
+.reservation-top h3,
+.reservation-top h4 {
+  color: #ffffff !important;
+}
+
+/* Date / time / people details */
+.reservation-details {
+  color: #ffffff !important;
+}
+
+.reservation-details p {
+  color: rgba(255, 255, 255, 0.78) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.8 !important;
+}
+
+.reservation-details strong {
+  color: #ff9b55 !important;
+  font-weight: 700 !important;
+}
+
+/* Icons */
+.reservation-details span {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* Reservation status */
+.status {
+  color: #65e6a5 !important;
+
+  background:
+    rgba(65, 230, 150, 0.14) !important;
+
+  border: 1px solid
+    rgba(65, 230, 150, 0.20) !important;
+}
+
+/* Cancel button */
+.cancel-button {
+  background:
+    linear-gradient(
+      135deg,
+      #ff5038,
+      #ff7048
+    ) !important;
+
+  color: #ffffff !important;
+
+  border: none !important;
+
+  box-shadow:
+    0 8px 25px rgba(255, 80, 56, 0.20) !important;
+}
+
+.cancel-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 30px rgba(255, 80, 56, 0.30) !important;
+}
+/* =====================================================
+   FIND YOUR TABLE - DARK PREMIUM THEME
+   ===================================================== */
+
+.reservation-card {
+  background:
+    radial-gradient(
+      circle at 90% 0%,
+      rgba(255, 170, 60, 0.10),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #17110e,
+      #24140d,
+      #120d0a
+    ) !important;
+
+  border: 1px solid rgba(255, 193, 7, 0.16) !important;
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.35) !important;
+
+  color: #ffffff !important;
+}
+
+/* Find Your Table heading */
+.reservation-card h2,
+.reservation-card h3 {
+  color: #ffffff !important;
+}
+
+/* Subtitle */
+.reservation-card > p {
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+
+/* Form labels */
+.reservation-card label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+/* Date and time inputs */
+.reservation-card input[type="date"],
+.reservation-card input[type="time"],
+.reservation-card select {
+  background: #211711 !important;
+  color: #ffffff !important;
+
+  border: 1px solid rgba(255, 193, 7, 0.28) !important;
+
+  border-radius: 10px !important;
+}
+
+/* Input placeholder */
+.reservation-card input::placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Calendar / clock icons */
+.reservation-card input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+/* Select dropdown text */
+.reservation-card select option {
+  background: #211711 !important;
+  color: #ffffff !important;
+}
+
+/* Find Available Tables button */
+.find-table-button {
+  background:
+    linear-gradient(
+      135deg,
+      #ffca55,
+      #f5a45b
+    ) !important;
+
+  color: #1b100b !important;
+
+  border: none !important;
+
+  box-shadow:
+    0 10px 30px rgba(255, 174, 70, 0.20) !important;
+}
+
+.find-table-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 15px 35px rgba(255, 174, 70, 0.32) !important;
+}
+/* =====================================================
+   PREMIUM RESTAURANT TYPOGRAPHY
+   ===================================================== */
+
+/* Main reservation headings */
+.reservation-page h1,
+.reservation-page h2,
+.reservation-page h3 {
+  font-family: Georgia, "Times New Roman", serif !important;
+  letter-spacing: 0.3px !important;
+}
+
+/* Reservation card headings */
+.my-reservation-card h3,
+.reservation-top h3,
+.reservation-top h4 {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.4px !important;
+}
+
+/* Reservation details */
+.my-reservation-card,
+.reservation-details,
+.reservation-details p {
+  font-family: "Trebuchet MS", Arial, sans-serif !important;
+}
+
+/* Date / time / people labels */
+.reservation-details strong {
+  font-family: "Trebuchet MS", Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px !important;
+}
+
+/* Confirmed badge */
+.my-reservation-card .status {
+  font-family: "Trebuchet MS", Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  text-transform: capitalize !important;
+}
+
+/* Cancel button */
+.my-reservation-card .cancel-button {
+  font-family: "Trebuchet MS", Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px !important;
+}

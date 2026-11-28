@@ -1,0 +1,497 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* =====================================
+   DINEMIND AI - AUTHENTICATION PAGE
+===================================== */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  background: #100e0c;
+  font-family: 'DM Sans', sans-serif;
+  overflow: hidden;
+}
+
+/* =====================================
+   LEFT SHOWCASE SECTION
+===================================== */
+
+.auth-showcase {
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(211, 139, 57, 0.18), transparent 35%),
+    radial-gradient(circle at 85% 85%, rgba(143, 74, 31, 0.2), transparent 35%),
+    linear-gradient(145deg, #21170f, #100e0c 70%);
+}
+
+.auth-showcase::before,
+.auth-showcase::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(230, 174, 91, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.auth-showcase::before {
+  width: 480px;
+  height: 480px;
+  top: -180px;
+  left: -180px;
+}
+
+.auth-showcase::after {
+  width: 600px;
+  height: 600px;
+  bottom: -300px;
+  right: -250px;
+}
+
+.showcase-content {
+  max-width: 540px;
+  position: relative;
+  z-index: 1;
+  animation: showcaseAppear 0.9s ease both;
+}
+
+.brand-logo {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 34px;
+  background: linear-gradient(135deg, #f5c477, #bd792e);
+  box-shadow: 0 12px 35px rgba(206, 139, 57, 0.25);
+  margin-bottom: 25px;
+}
+
+.showcase-content h1 {
+  color: #fff8ed;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 62px);
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin: 0;
+}
+
+.showcase-content h1 span {
+  color: #e8ad57;
+}
+
+.brand-tagline {
+  color: #e8ad57;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 12px;
+}
+
+.showcase-divider {
+  width: 75px;
+  height: 3px;
+  background: linear-gradient(90deg, #f3bd6c, transparent);
+  margin: 35px 0;
+}
+
+.showcase-content h2 {
+  color: #fff8ed;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 4vw, 53px);
+  line-height: 1.15;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.showcase-description {
+  max-width: 440px;
+  color: #c4b8a8;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.food-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.food-highlights div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  border: 1px solid rgba(232, 173, 87, 0.2);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.035);
+  transition: 0.3s ease;
+}
+
+.food-highlights div:hover {
+  background: rgba(232, 173, 87, 0.1);
+  transform: translateY(-3px);
+  border-color: rgba(232, 173, 87, 0.5);
+}
+
+.food-highlights span {
+  font-size: 16px;
+}
+
+.food-highlights p {
+  color: #e9dfd1;
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.food-slogan {
+  margin-top: 45px;
+  color: #e8ad57;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-style: italic;
+  letter-spacing: 0.4px;
+}
+
+/* =====================================
+   RIGHT LOGIN SECTION
+===================================== */
+
+.auth-form-area {
+  width: 50%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px;
+  background:
+    radial-gradient(circle at 80% 10%, rgba(232, 173, 87, 0.07), transparent 35%),
+    #f5f1e9;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 48px 42px;
+  background: #fffdf9;
+  border: 1px solid #eee5d8;
+  border-radius: 24px;
+  box-shadow:
+    0 25px 70px rgba(53, 37, 20, 0.09),
+    0 5px 15px rgba(53, 37, 20, 0.04);
+  animation: cardAppear 0.8s ease both;
+}
+
+.mobile-brand {
+  display: none;
+}
+
+.auth-heading {
+  margin-bottom: 35px;
+}
+
+.auth-label {
+  display: inline-block;
+  color: #b47a32;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 13px;
+}
+
+.auth-heading h2 {
+  color: #241b14;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0 0 10px;
+}
+
+.auth-heading p {
+  color: #8c8175;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  color: #493b2e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.input-wrapper {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: 1px solid #e8dfd3;
+  border-radius: 12px;
+  background: #faf8f4;
+  transition: all 0.25s ease;
+}
+
+.input-wrapper:focus-within {
+  border-color: #c58b43;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(197, 139, 67, 0.12);
+}
+
+.input-icon {
+  font-size: 17px;
+  opacity: 0.8;
+}
+
+.input-wrapper input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #30251c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+}
+
+.input-wrapper input::placeholder {
+  color: #aaa094;
+}
+
+.password-toggle {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 17px;
+  padding: 5px;
+  transition: transform 0.2s ease;
+}
+
+.password-toggle:hover {
+  transform: scale(1.12);
+}
+
+/* =====================================
+   LOGIN BUTTON
+===================================== */
+
+.auth-submit {
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 21px;
+  margin-top: 9px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #bd792e, #e2aa5c);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(189, 121, 46, 0.2);
+  transition: all 0.3s ease;
+}
+
+.auth-submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 28px rgba(189, 121, 46, 0.3);
+  background: linear-gradient(110deg, #a96723, #d99a47);
+}
+
+.auth-submit span:last-child {
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.auth-submit:hover span:last-child {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   SUCCESS AND ERROR MESSAGES
+===================================== */
+
+.auth-success,
+.auth-error {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.auth-success {
+  color: #247447;
+  background: #eaf7ef;
+  border: 1px solid #ccebd7;
+}
+
+.auth-error {
+  color: #b83232;
+  background: #fff0ee;
+  border: 1px solid #f4d0ca;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.auth-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 30px;
+  color: #8d8174;
+  font-size: 12px;
+}
+
+.auth-footer button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #b4772d;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.auth-footer button:hover {
+  color: #80501c;
+}
+
+.secure-note {
+  margin-top: 27px;
+  padding-top: 20px;
+  border-top: 1px solid #eee7dc;
+  text-align: center;
+  color: #a1978a;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes showcaseAppear {
+  from {
+    opacity: 0;
+    transform: translateX(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+  .auth-showcase {
+    padding: 40px;
+  }
+
+  .auth-form-area {
+    padding: 30px;
+  }
+
+  .auth-card {
+    padding: 38px 30px;
+  }
+
+  .food-highlights {
+    gap: 9px;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-page {
+    flex-direction: column;
+  }
+
+  .auth-showcase {
+    display: none;
+  }
+
+  .auth-form-area {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 18px;
+  }
+
+  .auth-card {
+    max-width: 460px;
+    padding: 38px 27px;
+  }
+
+  .mobile-brand {
+    display: block;
+    margin-bottom: 35px;
+    color: #b4772d;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .auth-heading h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 380px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+
+  .auth-heading h2 {
+    font-size: 27px;
+  }
+}
