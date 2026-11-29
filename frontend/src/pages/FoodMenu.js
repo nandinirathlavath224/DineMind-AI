@@ -72,7 +72,7 @@ function FoodMenu({
   ========================================= */
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/foods")
+    fetch("https://dinemind-ai-backend.onrender.com/api/foods")
       .then((response) => {
         if (!response.ok) {
           throw new Error(

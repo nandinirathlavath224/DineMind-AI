@@ -48,7 +48,7 @@ function CustomerDashboard({
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/recommendations/${user.id}`
+        `https://dinemind-ai-backend.onrender.com/api/recommendations/${user.id}`
       );
 
       const data = await response.json();

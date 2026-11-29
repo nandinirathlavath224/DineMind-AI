@@ -44,7 +44,7 @@ function OrderHistory({ onBack }) {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/orders/user/${user.id}`
+        `https://dinemind-ai-backend.onrender.com/api/orders/user/${user.id}`
       );
 
       if (!response.ok) {

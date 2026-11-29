@@ -63,7 +63,7 @@ function AdminDashboard() {
   const fetchStats = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/stats"
+        "https://dinemind-ai-backend.onrender.com/api/admin/stats"
       );
 
       const data = await response.json();
@@ -91,7 +91,7 @@ function AdminDashboard() {
   const fetchUsers = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/users"
+        "https://dinemind-ai-backend.onrender.com/api/admin/users"
       );
 
       const data = await response.json();
@@ -111,7 +111,7 @@ function AdminDashboard() {
   const fetchAnalytics = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/analytics"
+        "https://dinemind-ai-backend.onrender.com/api/admin/analytics"
       );
 
       const data = await response.json();

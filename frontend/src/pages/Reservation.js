@@ -51,7 +51,7 @@ function Reservation({ onBack }) {
 
       try {
         const response = await fetch(
-          `http://localhost:5000/api/reservations/user/${userId}`
+          `https://dinemind-ai-backend.onrender.com/api/reservations/user/${userId}`
         );
 
         const data = await response.json();
@@ -108,7 +108,7 @@ function Reservation({ onBack }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/reservations/available?reservation_date=${reservationDate}&reservation_time=${reservationTime}&number_of_people=${numberOfPeople}`
+        `https://dinemind-ai-backend.onrender.com/api/reservations/available?reservation_date=${reservationDate}&reservation_time=${reservationTime}&number_of_people=${numberOfPeople}`
       );
 
       const data = await response.json();
@@ -169,7 +169,7 @@ function Reservation({ onBack }) {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/reservations",
+        "https://dinemind-ai-backend.onrender.com/api/reservations",
         {
           method: "POST",
           headers: {
@@ -232,7 +232,7 @@ function Reservation({ onBack }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/reservations/${reservationId}/cancel`,
+        `https://dinemind-ai-backend.onrender.com/api/reservations/${reservationId}/cancel`,
         {
           method: "PUT",
           headers: {

@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://dinemind-ai-backend.onrender.com/api/auth";
 
 // Register user
 export const registerUser = async (userData) => {

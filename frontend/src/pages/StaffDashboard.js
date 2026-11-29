@@ -17,7 +17,7 @@ function StaffDashboard() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/orders/all"
+        "https://dinemind-ai-backend.onrender.com/api/orders/all"
       );
 
       const data = await response.json();
@@ -50,7 +50,7 @@ function StaffDashboard() {
   ) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/orders/${orderId}/status`,
+        `https://dinemind-ai-backend.onrender.com/api/orders/${orderId}/status`,
         {
           method: "PUT",
           headers: {
